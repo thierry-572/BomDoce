@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bom-Doce — confeitaria artesanal em Alvorada, RS.">
+  <title>Bom-Doce | Um mundo mais doce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    <span>🍓</span> Feito à mão, com carinho e muito açúcar! <span>♡</span>
+  </div>
+
+  <header class="navbar">
+    <a href="#" class="logo">
+      <span class="logo-symbol">B.</span>
+      <span class="logo-name">bom-doce<small>CONFEITARIA ARTESANAL</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+    <nav id="navigation">
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#sobre">Nossa história</a>
+      <a href="#contato" class="nav-cta">Fazer encomenda ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="eyebrow">✳ UM UNIVERSO DE SABORES ✳</span>
+
+        <h1>
+          Um mundo<br>
+          mais <span>doce</span><br>
+          começa aqui!
+        </h1>
+
+        <p>
+          Pequenas delícias, grandes momentos.
+          Descubra o sabor especial da confeitaria artesanal.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#cardapio" class="button-primary">Explorar delícias ↗</a>
+          <a href="#sobre" class="button-secondary">Conheça a Bom-Doce</a>
+        </div>
+
+        <div class="hero-location">
+          <span>♡</span> Feito com carinho em Alvorada, RS
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-decoration decoration-one">✿</div>
+        <div class="hero-decoration decoration-two">♡</div>
+        <div class="hero-decoration decoration-three">✦</div>
+
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1000"
+            alt="Bolo de confeitaria artesanal">
+        </div>
+
+        <div class="hero-sticker">
+          <span>FEITO</span>
+          <strong>COM AMOR</strong>
+          <span>♡</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker">
+      <div>
+        BOLOS ARTESANAIS ✳ DOCINHOS ✳ CARINHO EM CADA DETALHE ✳
+        BOLOS ARTESANAIS ✳ DOCINHOS ✳ CARINHO EM CADA DETALHE ✳
+      </div>
+    </div>
+
+    <section class="products section" id="cardapio">
+      <div class="section-header">
+        <span class="eyebrow">NOSSO CANTINHO DOCE</span>
+        <h2>Qual vai ser sua <span>delícia de hoje?</span></h2>
+        <p>Preparados com carinho para deixar seu dia mais feliz.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-filter="todos">Tudo gostoso</button>
+        <button class="filter" data-filter="bolos">Bolos</button>
+        <button class="filter" data-filter="tortas">Tortas</button>
+        <button class="filter" data-filter="doces">Docinhos</button>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card" data-category="bolos">
+          <div class="product-photo">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700" alt="Bolo de morango">
+            <span class="product-tag">Queridinho ♡</span>
+          </div>
+          <div class="product-details">
+            <span>BOLOS</span>
+            <h3>Bolo dos Sonhos</h3>
+            <p>Uma combinação deliciosa para momentos especiais.</p>
+            <div class="product-bottom">
+              <strong>Sob consulta</strong>
+              <button class="order-button" data-product="Bolo dos Sonhos">Encomendar ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="doces">
+          <div class="product-photo">
+            <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=700" alt="Cupcakes decorados">
+          </div>
+          <div class="product-details">
+            <span>DOCINHOS</span>
+            <h3>Cupcakes Felizes</h3>
+            <p>Pequenos bolinhos cheios de personalidade.</p>
+            <div class="product-bottom">
+              <strong>Sob consulta</strong>
+              <button class="order-button" data-product="Cupcakes Felizes">Encomendar ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="tortas">
+          <div class="product-photo">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=700" alt="Torta de frutas">
+            <span class="product-tag">Especial ✿</span>
+          </div>
+          <div class="product-details">
+            <span>TORTAS</span>
+            <h3>Torta Encantada</h3>
+            <p>Uma explosão de sabor em cada pedacinho.</p>
+            <div class="product-bottom">
+              <strong>Sob consulta</strong>
+              <button class="order-button" data-product="Torta Encantada">Encomendar ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="doces">
+          <div class="product-photo">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=700" alt="Cookies artesanais">
+          </div>
+          <div class="product-details">
+            <span>DOCINHOS</span>
+            <h3>Cookies da Casa</h3>
+            <p>Um carinho crocante para acompanhar seu dia.</p>
+            <div class="product-bottom">
+              <strong>Sob consulta</strong>
+              <button class="order-button" data-product="Cookies da Casa">Encomendar ↗</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="about section" id="sobre">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=900" alt="Preparação artesanal de doces">
+        <div class="about-label">♡ Feito à mão ♡</div>
+      </div>
+
+      <div class="about-content">
+        <span class="eyebrow">MAIS QUE UMA CONFEITARIA</span>
+        <h2>Tem carinho em cada <span>pedacinho.</span></h2>
+        <p>
+          A Bom-Doce nasceu da paixão por transformar ingredientes
+          simples em momentos inesquecíveis. Cada receita carrega
+          um pouquinho de criatividade, dedicação e amor.
+        </p>
+        <p>
+          Nossa missão é espalhar felicidade através de sabores
+          especiais e experiências deliciosas.
+        </p>
+        <a href="#contato" class="button-primary">Venha conhecer ↗</a>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="contact-decoration">✿</div>
+      <span class="eyebrow">VAMOS ADOÇAR SEU DIA?</span>
+      <h2>Um momento especial merece um doce especial.</h2>
+      <p>Entre em contato e faça sua encomenda!</p>
+      <a href="#" class="button-contact" id="contactButton">Conversar pelo WhatsApp ↗</a>
+      <span class="contact-location">📍 Alvorada — Rio Grande do Sul</span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo">
+      <span class="logo-symbol">B.</span>
+      <span class="logo-name">bom-doce<small>CONFEITARIA ARTESANAL</small></span>
+    </a>
+    <p>Espalhando doçura por aí. ♡</p>
+    <span>© 2026 Bom-Doce. Todos os direitos reservados.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
